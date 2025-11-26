@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Amigos de Patas</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="p-5">
+
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/logo.png" class="nav-img" alt="Logotipo pata de cachorro" width="80" loading="lazy">
+            
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+
+            <div id="acessibilidade" class="menu-acessibilidade">
+                <button id="botao-acessibilidade" class="btn btn-primary rotacao-botao fw-bold">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista ">
+                    <button id="aumentar-fonte" class="btn btn-primary fw-bold">A +</button>
+                    <button id="diminuir-fonte" class="btn btn-primary fw-bold">A -</button>
+                </div>
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main class="container my-5">
+
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-primary fst-italic fw-bold">Encontre seu</h1>
+                    <h1 class="display-3 text-warning fw-bold mb-3">Melhor Amigo</h1>
+                    
+                    <a href="#sobre" class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero
+                        adotar!</a>
+                </div>
+                <img src="img/image_4.png"
+                    alt="Um pequeno filhote de cachorro branco sentado na grama com a língua para fora"
+                    title="Adote um amigo hoje!" class="img-fluid img-inicio rounded-5">
+
+            </div>
+        </section>
+
+        <section id="sobre" class="my-5 pt-6 secao-sobre">
+            <div class="container d-flex align-items-center ">
+                <div class="col-4 d-flex justify-content-center">
+                    <img src="img/image_5.png" class="rounded-pill img-fluid" 
+                         alt="Um gato preto e branco deitado no encosto de um sofá" loading="lazy">
+                </div>
+                <div class="col-5">
+                    <h2>Por que adotar?</h2>
+                    <p class="p-2">Adoção é um ato de amor que salva vidas. Milhares de cães e gatos esperam por uma chance de ter um lar seguro e carinhoso.
+                        Ao adotar, você não apenas ganha um companheiro leal para toda a vida, mas também abre espaço para que outros animais possam ser resgatados.
+                        Nossos animais são vacinados e cheios de amor para dar. Dê uma chance ao amor incondicional!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2 class="text-center pt-5">Galeria</h2>
+            <div class="container p-3 mt-3 fundo-galeria ">
+
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4 mb-4">
+                        <img src="img/image_1.png"
+                            class="img-fluid rounded-5" 
+                            alt="Um cachorro boxer marrom e branco rolando de costas na grama" loading="lazy">
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <img src="img/image_6.png" 
+                            class="img-fluid rounded-5"
+                            alt="Um gato laranja malhado deitado de barriga para cima no carpete" loading="lazy">
+                    </div>
+                </div>
+                <div class="row mt-4 justify-content-md-center">
+                    <div class="col-md-4 mb-4">
+                        <img src="img/image_3.png" 
+                            class="img-fluid rounded-5"
+                            alt="Close do rosto de um cachorro marrom e branco com a língua para fora" loading="lazy">
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <img src="img/image_7.png"
+                            class="img-fluid rounded-5" 
+                            alt="Um gato branco de olhos azuis deitado de costas no chão de concreto" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario"> <h2 class="mb-3">Tenho interesse!</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                                placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                                placeholder="Conte para nós qual animal você gostou"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar
+                                interesse</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="text-center p-3 fst-italic">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Start by Alura. Projeto escolar sem fins comerciais.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
